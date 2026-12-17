@@ -6,7 +6,7 @@ This project presents an interactive Power BI dashboard designed to explore stud
 
 The dashboard demonstrates how data analytics and visualization can help identify patterns that may be useful when monitoring student performance.
 
-![Student Performance Dashboard](student-performance-dashboard.png)
+![Student Performance Dashboard](student-performance-dashboard.png.png)
 
 ## Dashboard Features
 
