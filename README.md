@@ -7,7 +7,7 @@ This project presents an interactive Power BI dashboard designed to explore stud
 The dashboard demonstrates how data analytics and visualization can help identify patterns that may be useful when monitoring student performance.
 
 ![Student Performance Dashboard](student-performance-dashboard.png.png)
-
+[Download Power BI Report (.pbix)](./Student_Performance_and_Dropout_Risk_Model.pbix)
 ## Dashboard Features
 
 - **Total Students:** Displays the number of students in the dataset.
